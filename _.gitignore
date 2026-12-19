@@ -1,0 +1,9 @@
+# Real student data and generated attendance records: keep these off GitHub
+students.csv
+records/
+
+# Build output
+build/
+dist/
+__pycache__/
+*.pyc
